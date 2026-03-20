@@ -1,0 +1,15 @@
+# 虚拟摄像头依赖
+# 基础依赖
+numpy
+opencv-python
+imutils
+
+# 虚拟摄像头 (可选，用于直接创建虚拟摄像头设备)
+# Windows/Linux/Mac 都支持
+pyvirtualcam
+
+# GUI依赖 (可选，用于图形界面)
+PyQt6
+
+# OBS WebSocket控制 (可选，用于自动控制OBS)
+# obs-websocket-py
